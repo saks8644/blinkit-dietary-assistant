@@ -1,0 +1,22 @@
+{
+  "short_name": "BlinkitGuard",
+  "name": "Blinkit Shopping & Dietary Health Guard",
+  "icons": [
+    {
+      "src": "/icon-192.svg",
+      "type": "image/svg+xml",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/icon-512.svg",
+      "type": "image/svg+xml",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#0b1329",
+  "theme_color": "#10b981",
+  "display": "standalone",
+  "orientation": "portrait",
+  "description": "Progressive Web App companion that scans Blinkit groceries for ingredients safety against medical and health constraints."
+}
